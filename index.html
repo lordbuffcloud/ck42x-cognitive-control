@@ -1,4 +1,8 @@
 <!doctype html>
+<!-- ⬡ CK42X · ck42x.com
+     MODULE: cognitive control trainer, single-file static app
+     gold on black. sting once.
+-->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -68,6 +72,8 @@
   <div class="footer">Local-first public trainer. Saves stay in this browser unless you export/import JSON.</div>
 </div>
 <script>
+// INVARIANT: all state lives in localStorage (ck42x.cognitiveControl.v1, ck42x.cognitiveControl.worksheet.v1); no network calls
+// SEE: daily-worksheet.html reads and writes the same worksheet key
 const $=id=>document.getElementById(id); const today=()=>new Date().toISOString().slice(0,10); const esc=s=>(s||'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m]));
 const pages=[['learn','Learn'],['practice','Practice'],['daily','Daily'],['journal','Journal'],['metrics','Metrics'],['review','Weekly Review']];
 const lessons=[
