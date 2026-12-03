@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lordbuffcloud.github.io/ck42x-cognitive-control/sitemap.xml
